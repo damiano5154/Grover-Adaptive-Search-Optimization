@@ -12,7 +12,7 @@ The main objective is to investigate the problem, design an effective solution, 
 ## Contents
 
 - `report.pdf` — Complete project report
-- `src/` — Source code (if available)
+- `src/` — Source code 
 - `notebooks/` — Jupyter notebooks used for experiments and analysis
 
 ## Requirements
