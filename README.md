@@ -14,7 +14,6 @@ The main objective is to investigate the problem, design an effective solution, 
 - `report.pdf` — Complete project report
 - `src/` — Source code (if available)
 - `notebooks/` — Jupyter notebooks used for experiments and analysis
-- `data/` — Datasets or additional resources (if available)
 
 ## Requirements
 
@@ -22,4 +21,4 @@ The required software dependencies and instructions for reproducing the experime
 
 ## Authors
 
-Project developed by [Your Name]
+Project developed by [damiano5154]
